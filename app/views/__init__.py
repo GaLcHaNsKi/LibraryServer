@@ -58,7 +58,7 @@ def index():
     return render_template(
         "index.html",
         title="Главная",
-        description="Library — Android-приложение для каталога и выдачи книг в домашней или небольшой библиотеке.",
+        description="Library — приложение для учёта книг на Android. Каталог, поиск, выдача и возврат книг в домашней или небольшой библиотеке.",
     )
 
 
